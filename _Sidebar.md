@@ -1,5 +1,5 @@
 **About**
-* home
+* [Home](https://github.com/Nergl02/KnockBackFFA/wiki)
 
 **Arena**
 * [Creating Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#creating-arena)
