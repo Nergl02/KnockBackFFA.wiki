@@ -9,3 +9,9 @@
 **Commands & Permissions**
 * [Arena Permissions](https://github.com/Nergl02/KnockBackFFA/wiki/Commands-&-Permissions#arena-permissions)
 * [Admin Permissions](https://github.com/Nergl02/KnockBackFFA/wiki/Commands-&-Permissions#admin-permissions)
+
+**Settings**
+* config.yml
+
+**Tutorials**
+* tutorial1
