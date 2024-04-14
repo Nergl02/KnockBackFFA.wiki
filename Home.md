@@ -7,3 +7,15 @@ Remember, our wiki is **regularly updated** with new information and guides, so 
 We hope you find our wiki helpful in understanding and utilizing our KnockBackFFA plugin to its fullest potential.
 
 
+.
+
+.
+
+.
+
+.
+
+
+If you need assistance despite having gone through our entire wiki, please join our [Discord Server](https://discord.gg/BqHG8q3Q4U) for further support.
+
+
