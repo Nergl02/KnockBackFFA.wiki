@@ -1,11 +1,11 @@
-About
+**About**
 * home
 
-Arena
+**Arena**
 * [Creating Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#creating-arena)
 * [Editing Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#editing-arena)
 * [Removing Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#removing-arena)
 
-Commands & Permissions
+**Commands & Permissions**
 * [Arena Permissions](https://github.com/Nergl02/KnockBackFFA/wiki/Commands-&-Permissions#arena-permissions)
 * [Admin Permissions](https://github.com/Nergl02/KnockBackFFA/wiki/Commands-&-Permissions#admin-permissions)
