@@ -1,5 +1,3 @@
-# Here are permissions that plugin KnockBackFFA is using:
-
 ## Arena Permissions
 
 **nerkubknbffa.arena.create** - Allows players to create new arena (/knbffa arena create)
