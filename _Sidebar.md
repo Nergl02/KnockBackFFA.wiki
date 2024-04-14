@@ -1,5 +1,6 @@
 **About**
 * [Home](https://github.com/Nergl02/KnockBackFFA/wiki)
+* [Discord Server](https://discord.gg/BqHG8q3Q4U)
 
 **Arena**
 * [Creating Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#creating-arena)
