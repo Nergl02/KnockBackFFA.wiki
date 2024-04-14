@@ -8,4 +8,6 @@ Once the points are marked, the player uses the command **/kbffa arena create *[
 
 To edit an arena, players can use the command **/knbffa arena edit *[arenaName]***. This command will open an editing menu where players can make modifications to the selected arena.
 
+In the open menu, players will find buttons for setting **spawns**, **configuring generators** around the map, and so forth.
+
 # Removing Arena
