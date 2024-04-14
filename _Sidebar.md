@@ -16,5 +16,8 @@
 **Tutorials**
 * tutorial1
 
+**FAQ**
+* faq1
+
 **Further Support**
 * [Discord Server](https://discord.gg/BqHG8q3Q4U)
