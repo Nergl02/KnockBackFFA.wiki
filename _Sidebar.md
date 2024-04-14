@@ -4,4 +4,4 @@ About
 Arena
 * [Creating Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#creating-arena)
 * [Editing Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#editing-arena)
-* [Creating Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#removing-arena)
+* [Removing Arena](https://github.com/Nergl02/KnockBackFFA/wiki/Arena#removing-arena)
