@@ -1,5 +1,5 @@
-In this section, you will find **all the placeholders** that **interact** with the **player** and **their statistics**.
-***
+## Player Placeholders
+
 **%knbffa_rank%** - returns the player's rank in KnockbackFFA.
 
 **%knbffa_kills%** - returns the number of player eliminations.
@@ -11,3 +11,5 @@ In this section, you will find **all the placeholders** that **interact** with t
 **%knbffa_killstreak%** - returns the current player's killstreak.
 
 **%knbffa_maxkillstreak%** - returns the maximum killstreak the player has achieved.
+
+## Arena Placeholders
