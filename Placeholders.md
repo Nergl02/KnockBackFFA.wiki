@@ -13,3 +13,9 @@
 **%knbffa_maxkillstreak%** - returns the maximum killstreak the player has achieved.
 
 ## Arena Placeholders
+
+**%knbffa_currentarena%** - returns the name of the current arena.
+
+**%knbffa_nextarena%** - returns the name of the next arena.
+
+**%knbffa_nextarenain%** - returns the time until the new arena starts.
