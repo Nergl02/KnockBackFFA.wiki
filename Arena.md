@@ -1,13 +1,13 @@
 # Creating Arena
 
-To create an arena, the player must first obtain a special tool using the command **/kbffa admin arenawand**. This tool is in the form of a wand, which the player uses to mark two opposite points that determine the dimensions of the arena.
+Creating an arena is a simple task. Just stand at the location where you want the spawn point for the specific arena and type **/knbffa setspawn [arenaName]**. After entering this command in the chat, a new arena will automatically be registered in arenas.yml.
 
-Once the points are marked, the player uses the command **/kbffa arena create *[arenaName]***, where ***[arenaName]*** is the name the player wants to give to the arena. After using this command, the arena is created and ready to be edited.
+A **safe zone** will automatically be created around the set spawn point, where players won't be able to attack. You can configure its size in **config.yml.**
 
 # Editing Arena
 
-To edit an arena, players can use the command **/knbffa arena edit *[arenaName]***. This command will open an editing menu where players can make modifications to the selected arena.
-
-In the open menu, players will find buttons for setting **spawns**, **configuring generators** around the map, and so forth.
+To **reset an already set spawn point** for a specific arena, simply **stand** at the **new location** and type **/knbffa resetspawnpoint [arenaName]**. This command will **delete** the **old spawn point** for the arena and set a **new one** at your **current position**.
 
 # Removing Arena
+
+To **remove a created arena**, simply type **/knbffa remove [arenaName]**. After entering this command, the specified arena will be deleted and no longer used.
