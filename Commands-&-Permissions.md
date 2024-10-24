@@ -1,8 +1,8 @@
 ## Arena Permissions
 
-**nerkubknbffa.arena.setspawn** - Allows players to create a new arena *(/knbffa setspawn [arenaName])*
+**nerkubknbffa.arena.setspawn** - Allows players to create a new arena with spawnpoint *(/knbffa setspawn [arenaName])*
 
-**nerkubknbffa.arena.resetspawn** - Allows players to edit an arena *(/knbffa resetspawn [arenaName])*
+**nerkubknbffa.arena.resetspawn** - Allows players to reset spawnpoint *(/knbffa resetspawn [arenaName])*
 
 **nerkubknbffa.arena.remove** - Allows players to remove an arena *(/knbffa remove [arenaName])*
 
