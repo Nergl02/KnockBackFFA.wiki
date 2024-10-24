@@ -2,6 +2,7 @@
 * [Home](https://github.com/Nergl02/KnockBackFFA/wiki)
 
 **Placeholders**
+* [Player Placeholders](https://github.com/Nergl02/KnockBackFFA/wiki/Placeholders#player-placeholders)
 * [Arena Placeholders](https://github.com/Nergl02/KnockBackFFA/wiki/Placeholders#arena-placeholders)
 
 **Arena**
